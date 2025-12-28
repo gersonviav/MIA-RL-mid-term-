@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1764546955",
+        "python_version": "3.10.0 (tags/v3.10.0:b494f59, Oct  4 2021, 19:00:18) [MSC v.1929 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\Usuario\\Documents\\rl\\rl_env\\Scripts\\mlagents-learn car_agent_config.yaml --run-id=carrito4 --train",
+        "mlagents_version": "0.28.0",
+        "mlagents_envs_version": "0.28.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.9.1+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1764547040"
+    },
+    "total": 85.14242719998583,
+    "count": 1,
+    "self": 0.00599439995130524,
+    "children": {
+        "run_training.setup": {
+            "total": 0.07074819999979809,
+            "count": 1,
+            "self": 0.07074819999979809
+        },
+        "TrainerController.start_learning": {
+            "total": 85.06568460003473,
+            "count": 1,
+            "self": 8.990010246634483e-05,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 85.06557049998082,
+                    "count": 1,
+                    "self": 85.06557049998082
+                },
+                "TrainerController._save_models": {
+                    "total": 2.41999514400959e-05,
+                    "count": 1,
+                    "self": 2.41999514400959e-05
+                }
+            }
+        }
+    }
+}
